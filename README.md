@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Currently: Web Development Team Lead @ PPS GmbH · Full Stack Developer @ Viame Group LTD
+  Currently on contract (not permanent): Web Development Team Lead @ PPS GmbH · Full Stack Developer @ Viame Group LTD
 </p>
 
 <p align="center">
@@ -28,6 +28,7 @@
 **Backend**
 ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/-AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
@@ -44,6 +45,8 @@
 **Database & Infrastructure**
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![VPS/Linux](https://img.shields.io/badge/-VPS/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
@@ -61,7 +64,9 @@
 
 ### 🚀 Featured Projects
 
-
+> 🔒 My most valuable projects are under NDA, so I can't share their code or
+> live access publicly. I'm happy to walk you through them in a live
+> screen-sharing session.
 
 #### 💰 Monetars — GPT Rewards Platform
 A "get-paid-to" (GPT) rewards platform: a marketing site plus a full member
